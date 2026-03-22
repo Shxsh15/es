@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Luxury Hotel" data-ka="ლუქს სასტუმრო" data-ru="Роскошный отель">Luxury Hotel</title>
+    <link rel="stylesheet" href="book.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header id="header">
+
+<div class="logo">
+<img src="photo/ChatGPT Image Mar 13, 2026, 01_17_28 AM.png" alt="Luxury Hotel Logo">
+</div>
+
+<nav class="nav">
+<a href="index.html"><button data-en="Home" data-ka="მთავარი" data-ru="Главная">Home</button></a>
+<a href="Rooms.html"><button data-en="Rooms" data-ka="ოთახები" data-ru="Номера">Rooms</button></a>
+<a href="book.html"><button data-en="Book" data-ka="დაჯავშნა" data-ru="Бронирование">Book</button></a>
+<a href="About.html"><button data-en="About Us" data-ka="ჩვენ შესახებ" data-ru="О нас">About Us</button></a>
+<a href="Contcat.html"><button data-en="Contact" data-ka="კონტაქტი" data-ru="Контакт">Contact</button></a>
+</nav>
+
+<div class="right-side">
+
+<div class="lang-selector">
+<button id="selected-lang">
+<img src="photo/great-britain-flag-flag-england-vector-icon-united-kingdom-flag-great-britain-10-eps_800531-104.avif" alt="English" class="flag">
+▼
+</button>
+
+<div id="lang-options" class="lang-options">
+<img src="photo/great-britain-flag-flag-england-vector-icon-united-kingdom-flag-great-britain-10-eps_800531-104.avif" data-lang="en" class="flag-option">
+<img src="photo/Flag_of_Georgia.svg.png" data-lang="ka" class="flag-option">
+<img src="photo/flag-russia-flag-nation_979270-2735.avif" data-lang="ru" class="flag-option">
+</div>
+
+</div>
+
+<div class="login">
+  <a href="login.html" id="login-link">
+    <img src="photo/White user icon for .png" alt="Login">
+  </a>
+  <div id="welcome-message"></div>
+</div>
+
+
+</div>
+
+</header>
+
+<section class="stay">
+  <h1 class="satauri" data-en="Book Your Stay" data-ka="დაჯავშნეთ თქვენი ყოფნა" data-ru="Забронируйте пребывание">
+    <span>Book Your Stay</span>
+  </h1>
+</section>
+
+<div class="booking-bar">
+  <input type="date" class="box" placeholder="" data-en="Check-in" data-ka="შემოსვლა" data-ru="Заезд">
+  <input type="date" class="box" placeholder="" data-en="Check-out" data-ka="გასვლა" data-ru="Выезд">
+  <select class="box">
+    <option data-en="1 Guest" data-ka="1 სტუმარი" data-ru="1 гость">1 Guest</option>
+    <option data-en="2 Guests" data-ka="2 სტუმარი" data-ru="2 гостя">2 Guests</option>
+    <option data-en="3 Guests" data-ka="3 სტუმარი" data-ru="3 гостя">3 Guests</option>
+    <option data-en="4 Guests" data-ka="4 სტუმარი" data-ru="4 гостя">4 Guests</option>
+    <option data-en="5 Guests" data-ka="5 სტუმარი" data-ru="5 гостей">5 Guests</option>
+  </select>
+  <button class="search-btn" onclick="searchRooms()" data-en="Search" data-ka="ძიება" data-ru="Поиск">Search</button>
+</div>
+
+<!-- Room Card 1 -->
+<div class="room-card">
+  <img src="photo/📸 Capturing Luxury & Elegance _ Hotel Photographer in Montreal 🏨✨.jpg" class="room-img" alt="Deluxe Room">
+  <div class="room-info">
+    <h2 data-en="Deluxe Room" data-ka="დელუქს ოთახი" data-ru="Делюкс номер">Deluxe Room</h2>
+    <h3 data-en="Spacious, comfortable room with modern amenities." data-ka="სივრცე, კომფორტული ოთახი თანამედროვე სერვისებით." data-ru="Просторный, комфортный номер с современными удобствами.">
+      Spacious, comfortable room with modern amenities.
+    </h3>
+    <div class="room-select">
+      <label data-en="Rooms:" data-ka="ოთახები:" data-ru="Номера:">Rooms:</label>
+      <select class="room-count">
+        <option value="1" data-en="1 Room" data-ka="1 ოთახი" data-ru="1 номер">1 Room</option>
+        <option value="2" data-en="2 Rooms" data-ka="2 ოთახი" data-ru="2 номера">2 Rooms</option>
+        <option value="3" data-en="3 Rooms" data-ka="3 ოთახი" data-ru="3 номера">3 Rooms</option>
+        <option value="4" data-en="4 Rooms" data-ka="4 ოთახი" data-ru="4 номера">4 Rooms</option>
+      </select>
+    </div>
+  </div>
+ <div class="room-right">
+    <h2 class="total-price">$98</h2>
+    <button class="select-btn" 
+            data-en="Select Room" 
+            data-ka="აირჩიეთ ოთახი" 
+            data-ru="Выбрать номер"
+            onclick="window.location.href='deluxe.html'">
+      Select Room
+    </button>
+</div>
+</div>
+
+<!-- Room Card 2 -->
+<div class="room-card">
+  <img src="photo/Deluxe Five Star Hotel Standard Room.jpg" class="room-img" alt="Luxury Suite">
+  <div class="room-info">
+    <h2 data-en="Luxury Suite" data-ka="ლუქს სუიტი" data-ru="Люксовый номер">Luxury Suite</h2>
+    <h3 data-en="Elegant suite with premium facilities and panoramic views." data-ka="ელეგანტური სუიტი პრემიუმ სერვისებით და პანორამული ხედით." data-ru="Элегантный люкс с премиальными удобствами и панорамными видами.">
+      Elegant suite with premium facilities and panoramic views.
+    </h3>
+    <div class="room-select">
+      <label data-en="Rooms:" data-ka="ოთახები:" data-ru="Номера:">Rooms:</label>
+      <select class="room-count">
+        <option value="1" data-en="1 Room" data-ka="1 ოთახი" data-ru="1 номер">1 Room</option>
+        <option value="2" data-en="2 Rooms" data-ka="2 ოთახი" data-ru="2 номера">2 Rooms</option>
+        <option value="3" data-en="3 Rooms" data-ka="3 ოთახი" data-ru="3 номера">3 Rooms</option>
+        <option value="4" data-en="4 Rooms" data-ka="4 ოთახი" data-ru="4 номера">4 Rooms</option>
+      </select>
+    </div>
+  </div>
+  <div class="room-right">
+    <h2 class="total-price">$150</h2>
+    <button class="select-btn" data-en="Select Room" data-ka="აირჩიეთ ოთახი" data-ru="Выбрать номер">Select Room</button>
+  </div>
+</div>
+
+<!-- Room Card 3 -->
+<div class="room-card">
+  <img src="photo/3d Rendering Of A Modern And Natural Styled Bedroom Interior, Hotel Room, Hotel Bedroom, Bedroom Background Image And Wallpaper for Free Download.jpg" class="room-img" alt="Presidential Room">
+  <div class="room-info">
+    <h2 data-en="Presidential Room" data-ka="პრეზიდენტის ოთახი" data-ru="Президентский номер">Presidential Room</h2>
+    <h3 data-en="Luxurious room with exclusive amenities and ultimate comfort." data-ka="ლუქსიანი ოთახი ექსკლუზიური სერვისებით და სრული კომფორტით." data-ru="Роскошный номер с эксклюзивными удобствами и максимальным комфортом.">
+      Luxurious room with exclusive amenities and ultimate comfort.
+    </h3>
+    <div class="room-select">
+      <label data-en="Rooms:" data-ka="ოთახები:" data-ru="Номера:">Rooms:</label>
+      <select class="room-count">
+        <option value="1" data-en="1 Room" data-ka="1 ოთახი" data-ru="1 номер">1 Room</option>
+        <option value="2" data-en="2 Rooms" data-ka="2 ოთახი" data-ru="2 номера">2 Rooms</option>
+        <option value="3" data-en="3 Rooms" data-ka="3 ოთახი" data-ru="3 номера">3 Rooms</option>
+        <option value="4" data-en="4 Rooms" data-ka="4 ოთახი" data-ru="4 номера">4 Rooms</option>
+      </select>
+    </div>
+  </div>
+  <div class="room-right">
+    <h2 class="total-price">$300</h2>
+    <button class="select-btn" data-en="Select Room" data-ka="აირჩიეთ ოთახი" data-ru="Выбрать номер">Select Room</button>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3 data-en="Contact Us" data-ka="დაგვიკავშირდით" data-ru="Свяжитесь с нами">Contact Us</h3>
+      <p>info@luxuryhotel.com</p>
+      <p>+1 (800) 123-4567</p>
+      <p data-en="123 Paradise Road, Oceanview, CA 98765" data-ka="123 პარადაისი, ოკენვიუ, CA 98765" data-ru="123 Парадиз Роуд, Оушнвью, CA 98765">123 Paradise Road,<br> Oceanview, CA 98765</p>
+    </div>
+
+    <div class="footer-section">
+      <h3 data-en="Quick Links" data-ka="საჩქარო ლინკები" data-ru="Быстрые ссылки">Quick Links</h3>
+      <a href="index.html" data-en="Home" data-ka="მთავარი" data-ru="Главная">Home</a>
+      <a href="Rooms.html" data-en="Rooms" data-ka="ოთახები" data-ru="Номера">Rooms</a>
+      <a href="book.html" data-en="Book" data-ka="დაჯავშნა" data-ru="Бронирование">Book</a>
+      <a href="About.html" data-en="About Us" data-ka="ჩვენს შესახებ" data-ru="О нас">Book</a>
+      <a href="Contcat.html" data-en="Contact" data-ka="კონტაქტი" data-ru="Контакты">Contact us</a>
+    </div>
+
+    <div class="footer-section">
+      <h3 data-en="Follow Us" data-ka="გვიპოვეთ" data-ru="Подписывайтесь">Follow Us</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">TripAdvisor</a>
+    </div>
+
+    <div class="footer-section">
+      <h3 data-en="Newsletter" data-ka="ახალ ამბები" data-ru="Новости">Newsletter</h3>
+      <p data-en="Subscribe to our newsletter for exclusive offers & updates." data-ka="გამოწერა ექსკლუზიური შეთავაზებებისთვის" data-ru="Подпишитесь на нашу рассылку, чтобы получать эксклюзивные предложения и новости.">Subscribe to our newsletter for exclusive offers & updates.</p>
+
+      <div class="newsletter">
+        <input type="email" placeholder="Enter your email">
+        <button data-en="Subscribe" data-ka="გამოწერა" data-ru="Подписаться">Subscribe</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Luxury Hotel. All rights reserved.</p>
+    <p>
+      <a href="#" data-en="Privacy Policy" data-ka="კონფიდენციალურობის პოლიტიკა" data-ru="Политика конфиденциальности">Privacy Policy</a> |
+      <a href="#" data-en="Terms & Conditions" data-ka="წესები და პირობები" data-ru="Правила и условия">Terms & Conditions</a>
+    </p>
+  </div>
+
+</footer>
+
+<script src="axali.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const welcomeDiv = document.getElementById("welcome-message");
+  const loginLink = document.getElementById("login-link");
+
+  // Check if user is logged in
+  const currentUser = localStorage.getItem("currentUser");
+
+  if (currentUser && welcomeDiv) {
+    welcomeDiv.textContent =  currentUser;
+  }
+
+  // Redirect login link
+  if (loginLink) {
+    loginLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (currentUser) {
+        window.location.href = "account.html"; // logged in
+      } else {
+        window.location.href = "login.html";   // not logged in
+      }
+    });
+  }
+});
+</script>
+</body>
+</html>

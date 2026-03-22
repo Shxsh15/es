@@ -1,0 +1,374 @@
+html,body {
+  margin:0;
+  padding:0;
+  height:100%;
+  font-family:'Open Sans',sans-serif;
+  background:#f5f3ef;
+}
+
+/* HEADER */
+header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:110px;
+  background:linear-gradient(to bottom, rgb(0,0,0), rgba(0,0,0,0));
+  padding:10px 40px;
+  z-index:1000;
+  transition:all 0.3s ease;
+}
+
+header.scrolled {
+  height:70px;
+  background:rgba(0,0,0,0.75);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+header.scrolled .logo img {
+  width:100px;
+  transition: width 0.3s ease;
+}
+
+/* STRUCTURE */
+.logo { flex:1; }
+.logo img { width:130px; height:auto; }
+
+/* NAVIGATION */
+.nav {
+  flex:2;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  padding-right:340px;
+}
+.nav a { text-decoration:none; }
+.nav button {
+  background:none;
+  border:none;
+  color:white;
+  font-size:24px;
+  line-height:1.2;
+  font-weight:bold;
+  cursor:pointer;
+  opacity:0.7;
+  transition:0.3s;
+  white-space:nowrap;
+  padding:0 10px;
+  position:relative;
+  min-width:140px;
+  text-align:center;
+  flex:0 0 auto;
+}
+.nav button:hover { opacity:1; transform:scale(1.1); }
+.nav button::after {
+  content:"";
+  position:absolute;
+  bottom:-5px;
+  left:50%;
+  width:0%;
+  height:2px;
+  background:gold;
+  transition:width 0.3s ease, left 0.3s ease;
+}
+.nav button:hover::after { width:100%; left:0; }
+
+/* RIGHT SIDE */
+.right-side {
+  flex:1;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:15px;
+  padding-right:75px;
+}
+
+/* LANGUAGE SELECTOR */
+.lang-selector { position:relative; }
+#selected-lang {
+  background:white;
+  border:1px solid #ccc;
+  padding:4px 8px;
+  border-radius:5px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  font-size:17px;
+  width:65px;
+  justify-content:center;
+}
+#selected-lang .flag { width:30px; height:20px; }
+.lang-options {
+  display:none;
+  position:absolute;
+  top:35px;
+  right:0;
+  background:white;
+  padding:5px;
+  border-radius:5px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.3);
+}
+.lang-options .flag-option {
+  width:30px;
+  height:20px;
+  margin:3px;
+  cursor:pointer;
+  transition:0.2s;
+}
+.lang-options .flag-option:hover { transform:scale(1.2); }
+
+/* LOGIN */
+.login img {
+  width:100px;
+  height:100px;
+  object-fit:cover;
+  cursor:pointer;
+  padding-top:10px;
+  transition:0.3s;
+}
+.login img:hover { transform:scale(1.15); }
+
+/* HERO */
+.deluxe-hero {
+  height:60vh;
+  background:url("photo/📸\ Capturing\ Luxury\ &\ Elegance\ _\ Hotel\ Photographer\ in\ Montreal\ 🏨✨.jpg") center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  text-align:center;
+  color:white;
+}
+.deluxe-hero .overlay {
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background:rgba(0,0,0,0.5);
+}
+.deluxe-hero h1 { font-size:60px; font-weight:700; z-index:1; }
+.deluxe-hero h2 { font-size:28px; font-weight:300; z-index:1; }
+
+/* ROOM DETAILS */
+.room-details {
+  display: flex;
+  gap: 40px;
+  padding: 60px;
+  background: white;
+}
+
+/* Left side images */
+.images {
+  flex: 1;
+}
+.images .main-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  cursor: pointer;
+}
+.thumbs {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+.thumbs img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.thumbs img:hover { transform: scale(1.1); }
+
+/* Right side info */
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.info h3 { font-size: 28px; margin-bottom: 15px; }
+.info p { line-height: 1.6; margin-bottom: 20px; }
+.amenities { list-style: none; padding: 0; }
+.amenities li { margin-bottom: 10px; font-size: 18px; }
+
+/* Lightbox overlay */
+.lightbox {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+  z-index:2000;
+  overflow: hidden;
+}
+
+.lightbox img {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.lightbox span.prev,
+.lightbox span.next {
+  position: absolute;
+  top:50%;
+  font-size:50px;
+  color:white;
+  padding:10px;
+  cursor:pointer;
+  user-select:none;
+  transform: translateY(-50%);
+  transition: color 0.2s;
+}
+.lightbox span.prev:hover,
+.lightbox span.next:hover {
+  color: gold;
+}
+.lightbox span.prev { left:20px; }
+.lightbox span.next { right:20px; }
+
+.thumbs img:hover { transform:scale(1.1); }
+.info { flex:1; }
+.info h3 { font-size:28px; margin-bottom:15px; }
+.info p { line-height:1.6; margin-bottom:20px; }
+.amenities { list-style:none; padding:0; }
+.amenities li { margin-bottom:10px; font-size:18px; }
+
+/* BOOKING FORM */
+.booking {
+  background:linear-gradient(180deg, #001f5c, #003399);
+  color:white;
+  padding:60px;
+  text-align:center;
+}
+.booking h2 { font-size:36px; margin-bottom:30px; }
+form {
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+form label { text-align:left; font-weight:bold; }
+
+/* Calendar inputs (Flatpickr-ready) */
+form input[type="text"] {
+  padding:12px;
+  border-radius:6px;
+  border:2px solid transparent;
+  outline:none;
+  font-size:16px;
+  background:rgba(255,255,255,0.9);
+  transition:all 0.3s ease;
+  cursor:pointer;
+}
+form input[type="text"]:hover {
+  border-color:gold;
+  background:#fff;
+  box-shadow:0 0 10px rgba(255,215,0,0.5);
+}
+form input[type="text"]:focus {
+  border-color:orange;
+  background:#fff;
+  box-shadow:0 0 12px rgba(255,165,0,0.6);
+}
+
+/* Other inputs */
+form select, form textarea {
+  padding:12px;
+  border-radius:6px;
+  border:none;
+  outline:none;
+  font-size:16px;
+  background:rgba(255,255,255,0.9);
+  transition:all 0.3s ease;
+}
+form select:hover, form textarea:hover {
+  box-shadow:0 0 10px rgba(255,215,0,0.5);
+}
+
+form button {
+  background:linear-gradient(45deg, gold, orange);
+  color:#222;
+  font-size:20px;
+  font-weight:bold;
+  padding:14px;
+  border-radius:50px;
+  cursor:pointer;
+  transition:0.3s;
+}
+form button:hover {
+  transform:translateY(-3px) scale(1.05);
+  box-shadow:0 6px 15px rgba(0,0,0,0.3);
+}
+
+.flatpickr-calendar {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  font-family: 'Open Sans', sans-serif;
+  overflow: hidden;
+}
+
+/* Header (month + year) */
+.flatpickr-months {
+  background: white;
+  color: white;
+  padding: 8px 0;
+}
+
+.flatpickr-current-month {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Weekdays row */
+.flatpickr-weekdays {
+  background: #f0f0f0;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Individual days */
+.flatpickr-day {
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.flatpickr-day:hover {
+  background: rgba(255,215,0,0.2);
+  transform: scale(1.1);
+}
+
+/* Selected day */
+.flatpickr-day.selected {
+  background: linear-gradient(45deg, gold, orange);
+  color: #222;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(255,215,0,0.6);
+}
+
+/* Today’s highlight */
+.flatpickr-day.today {
+  border: 2px solid gold;
+}
+
+/* Disabled days */
+.flatpickr-day.disabled {
+  color: #aaa;
+  background: #f5f5f5;
+}

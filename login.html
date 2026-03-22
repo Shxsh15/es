@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="login.css" />
+  <title data-en="Form" data-ka="ფორმა" data-ru="Форма">Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="logo">
+    <img src="photo/ChatGPT Image Mar 13, 2026, 01_17_28 AM.png" alt="Luxury Hotel Logo">
+  </div>
+
+  <nav class="nav">
+    <a href="index.html"><button data-en="Home" data-ka="მთავარი" data-ru="Главная">Home</button></a>
+    <a href="Rooms.html"><button data-en="Rooms" data-ka="ოთახები" data-ru="Номера">Rooms</button></a>
+    <a href="book.html"><button data-en="Book" data-ka="დაჯავშნა" data-ru="Бронирование">Book</button></a>
+    <a href="About.html"><button data-en="About Us" data-ka="ჩვენ შესახებ" data-ru="О нас">About Us</button></a>
+    <a href="Contcat.html"><button data-en="Contact" data-ka="კონტაქტი" data-ru="Контакт">Contact</button></a>
+  </nav>
+
+  <div class="right-side">
+    <!-- Language selector -->
+    <div class="lang-selector">
+      <button id="selected-lang">
+        <img src="photo/great-britain-flag-flag-england-vector-icon-united-kingdom-flag-great-britain-10-eps_800531-104.avif" class="flag">
+        ▼
+      </button>
+      <div id="lang-options" class="lang-options">
+        <img src="photo/great-britain-flag-flag-england-vector-icon-united-kingdom-flag-great-britain-10-eps_800531-104.avif" data-lang="en" class="flag-option">
+        <img src="photo/Flag_of_Georgia.svg.png" data-lang="ka" class="flag-option">
+        <img src="photo/flag-russia-flag-nation_979270-2735.avif" data-lang="ru" class="flag-option">
+      </div>
+    </div>
+
+    <!-- Login button -->
+<div class="login">
+  <a href="login.html" id="login-link">
+    <img src="photo/White user icon for .png" alt="Login">
+  </a>
+<div id="welcome-message"></div>
+</div>
+</div>
+</header>
+
+
+<!-- LOGIN FORM -->
+<div class="login-wrap">
+  <div class="login-html">
+
+    <input id="tab-1" type="radio" name="tab" class="sign-in" checked>
+    <label for="tab-1" class="tab" data-en="Sign In" data-ka="შესვლა" data-ru="Вход">Sign In</label>
+
+    <input id="tab-2" type="radio" name="tab" class="sign-up">
+    <label for="tab-2" class="tab" data-en="Sign Up" data-ka="რეგისტრაცია" data-ru="Регистрация">Sign Up</label>
+
+    <div class="login-form">
+
+  <!-- SIGN IN -->
+ <!-- SIGN IN -->
+<div class="sign-in-htm">
+  <div class="group">
+    <label for="signin-user" class="label">Username</label>
+    <input id="signin-user" type="text" class="input">
+  </div>
+
+  <div class="group">
+    <label for="signin-pass" class="label">Password</label>
+    <input id="signin-pass" type="password" class="input">
+  </div>
+
+  <!-- Keep me signed in -->
+  <div class="group">
+    <input type="checkbox" id="keep-signed-in">
+    <label for="keep-signed-in">Keep me signed in</label>
+  </div>
+
+  <div class="group">
+    <input type="button" class="button" value="Sign In" id="signin-btn">
+  </div>
+
+  <!-- Forgot Username -->
+  <div class="group">
+    <button type="button" id="forgot-username" class="link-btn">Forgot Username?</button>
+  </div>
+
+  <!-- Social Login -->
+  <div class="social-login">
+    <p>Or sign in with:</p>
+    <button class="social-btn google">Google</button>
+    <button class="social-btn facebook">Facebook</button>
+    <button class="social-btn instagram">Instagram</button>
+    <button class="social-btn apple">Apple</button>
+    <button class="social-btn linkedin">LinkedIn</button>
+  </div>
+</div>
+
+
+  <!-- SIGN UP -->
+  <div class="sign-up-htm">
+    <div class="group">
+      <label for="signup-user" class="label">Username</label>
+      <input id="signup-user" type="text" class="input">
+    </div>
+
+    <div class="group">
+      <label for="signup-pass" class="label">Password</label>
+      <input id="signup-pass" type="password" class="input">
+    </div>
+
+    <div class="group">
+      <label for="signup-repeat" class="label">Repeat Password</label>
+      <input id="signup-repeat" type="password" class="input">
+    </div>
+
+    <div class="group">
+      <label for="signup-email" class="label">Email</label>
+      <input id="signup-email" type="text" class="input">
+    </div>
+
+    <div class="group">
+      <input type="button" class="button" value="Sign Up" id="signup-btn">
+        </div>
+      </div>  
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-section">
+<h3 data-en="Contact Us" data-ka="კონტაქტი" data-ru="Контакты">Contact Us</h3>
+<p>info@luxuryhotel.com</p>
+<p>+1 (800) 123-4567</p>
+<p>123 Paradise Road<br>Oceanview, CA 98765</p>
+</div>
+
+<div class="footer-section">
+<h3 data-en="Quick Links" data-ka="სწრაფი ბმულები" data-ru="Быстрые ссылки">Quick Links</h3>
+<a href="index.html" data-en="Home" data-ka="მთავარი" data-ru="Главная">Home</a>
+<a href="Rooms.html" data-en="Rooms" data-ka="ოთახები" data-ru="Номера">Rooms</a>
+<a href="book.html" data-en="Book" data-ka="დაჯავშნა" data-ru="Бронирование">Book</a>
+<a href="About.html" data-en="About Us" data-ka="ჩვენ შესახებ" data-ru="О нас">About Us</a>
+<a href="Contcat.html" data-en="Contact" data-ka="კონტაქტი" data-ru="Контакт">Contact</a>
+</div>
+
+<div class="footer-section">
+<h3 data-en="Follow Us" data-ka="გამოგვყევით" data-ru="Мы в соцсетях">Follow Us</h3>
+<a href="#">Facebook</a>
+<a href="#">Twitter</a>
+<a href="#">Instagram</a>
+<a href="#">TripAdvisor</a>
+</div>
+
+<div class="footer-section">
+<h3 data-en="Newsletter" data-ka="ნიუსლეთერი" data-ru="Новости">Newsletter</h3>
+
+<p data-en="Subscribe to our newsletter for exclusive offers & updates." data-ka="გამოიწერეთ სიახლეები სპეციალური შეთავაზებების მისაღებად." data-ru="Подпишитесь, чтобы получать специальные предложения.">Subscribe to our newsletter for exclusive offers & updates.</p>
+
+<div class="newsletter">
+<input type="email" data-en="Enter your email" data-ka="შეიყვანეთ ელფოსტა" data-ru="Введите email" placeholder="Enter your email">
+<button data-en="Subscribe" data-ka="გამოწერა" data-ru="Подписаться">Subscribe</button>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p data-en="© 2026 Luxury Hotel. All rights reserved." data-ka="© 2026 Luxury Hotel. ყველა უფლება დაცულია." data-ru="© 2026 Luxury Hotel. Все права защищены.">© 2026 Luxury Hotel. All rights reserved.</p>
+</div>
+
+</footer>
+
+
+<script src="racxa.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const signupBtn = document.getElementById("signup-btn");
+  const signinBtn = document.getElementById("signin-btn");
+  const welcomeDiv = document.getElementById("welcome-message");
+  const loginLink = document.getElementById("login-link");
+
+  // Show logged user if already logged in
+  let currentUser = localStorage.getItem("currentUser");
+  if (currentUser && welcomeDiv) {
+    welcomeDiv.textContent = currentUser; // always show username
+  }
+
+  // SIGN UP
+  signupBtn?.addEventListener("click", () => {
+    const username = document.getElementById("signup-user").value.trim();
+    const email = document.getElementById("signup-email").value.trim();
+    const password = document.getElementById("signup-pass").value.trim();
+    const repeat = document.getElementById("signup-repeat").value.trim();
+
+    if (!username || !email || !password || !repeat) return;
+    if (password !== repeat) return;
+
+    let users = JSON.parse(localStorage.getItem("users")) || [];
+
+    if (users.find(u => u.email === email)) return; // prevent duplicate email
+
+    const hashed = CryptoJS.SHA256(password).toString();
+    users.push({ username, email, password: hashed });
+    localStorage.setItem("users", JSON.stringify(users));
+
+    // Save current user (store username for display)
+    localStorage.setItem("currentUser", username);
+    window.location.href = "index.html";
+  });
+
+  // SIGN IN (by email)
+  signinBtn?.addEventListener("click", () => {
+    const email = document.getElementById("signin-user").value.trim(); // email field
+    const password = document.getElementById("signin-pass").value.trim();
+
+    let users = JSON.parse(localStorage.getItem("users")) || [];
+    const hashed = CryptoJS.SHA256(password).toString();
+
+    const user = users.find(u => u.email === email && u.password === hashed);
+
+    if (user) {
+      // Save username for display
+      localStorage.setItem("currentUser", user.username);
+      if (welcomeDiv) welcomeDiv.textContent = user.username;
+      window.location.href = "index.html";
+    }
+  });
+
+  // LOGIN LINK REDIRECT
+  loginLink?.addEventListener("click", (e) => {
+    e.preventDefault();
+    currentUser = localStorage.getItem("currentUser");
+    if (currentUser) {
+      window.location.href = "account.html";
+    } else {
+      window.location.href = "login.html";
+    }
+  });
+});
+</script>
+</body>
+</html>

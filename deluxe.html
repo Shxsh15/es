@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deluxe Room - Luxury Hotel</title>
+  <link rel="stylesheet" href="deluxe.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">
+    <img src="photo/ChatGPT Image Mar 13, 2026, 01_17_28 AM.png" alt="Luxury Hotel Logo">
+  </div>
+
+  <nav class="nav">
+    <a href="index.html"><button data-en="Home" data-ka="მთავარი" data-ru="Главная">Home</button></a>
+    <a href="Rooms.html"><button data-en="Rooms" data-ka="ოთახები" data-ru="Номера">Rooms</button></a>
+    <a href="book.html"><button data-en="Book" data-ka="დაჯავშნა" data-ru="Бронирование">Book</button></a>
+    <a href="About.html"><button data-en="About Us" data-ka="ჩვენ შესახებ" data-ru="О нас">About Us</button></a>
+    <a href="Contcat.html"><button data-en="Contact" data-ka="კონტაქტი" data-ru="Контакт">Contact</button></a>
+  </nav>
+
+  <div class="right-side">
+    <div class="lang-selector">
+      <button id="selected-lang">
+        <img src="photo/great-britain-flag-flag-england-vector-icon-united-kingdom-flag-great-britain-10-eps_800531-104.avif" alt="English" class="flag">
+        ▼
+      </button>
+      <div id="lang-options" class="lang-options">
+        <img src="photo/great-britain-flag-flag-england-vector-icon-united-kingdom-flag-great-britain-10-eps_800531-104.avif" data-lang="en" class="flag-option">
+        <img src="photo/Flag_of_Georgia.svg.png" data-lang="ka" class="flag-option">
+        <img src="photo/flag-russia-flag-nation_979270-2735.avif" data-lang="ru" class="flag-option">
+      </div>
+    </div>
+    <div class="login">
+      <a href="login.html"><img src="photo/White user icon for .png" alt="Login"></a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="deluxe-hero">
+  <div class="overlay"></div>
+  <h1>Deluxe Room</h1>
+  <h2>Experience Luxury & Comfort</h2>
+</section>
+
+<!-- ROOM DETAILS -->
+<section class="room-details">
+  <div class="images">
+  <img src="photo/📸 Capturing Luxury & Elegance _ Hotel Photographer in Montreal 🏨✨.jpg" alt="Deluxe Room View" class="main-img" id="mainImage">
+  <div class="thumbs">
+    <img src="photo/3d Rendering Of A Modern And Natural Styled Bedroom Interior, Hotel Room, Hotel Bedroom, Bedroom Background Image And Wallpaper for Free Download.jpg" alt="Deluxe Room Bed">
+    <img src="photo/Deluxe Five Star Hotel Standard Room.jpg" alt="Deluxe Room Bathroom">
+    <img src="photo/visualsofdana-T5pL6ciEn-I-unsplash.jpg" alt="Deluxe Room Balcony">
+  </div>
+</div>
+
+
+  <div class="info">
+    <h3>About the Room</h3>
+    <p>
+      Our Deluxe Room offers a spacious retreat with elegant décor, king-size bed,
+      private balcony, and a marble bathroom. Perfect for couples or solo travelers
+      seeking comfort and sophistication.
+    </p>
+    <ul class="amenities">
+      <li>✔ King-size bed</li>
+      <li>✔ Private balcony with city view</li>
+      <li>✔ Marble bathroom with rain shower</li>
+      <li>✔ Complimentary Wi-Fi</li>
+      <li>✔ 55" Smart TV</li>
+      <li>✔ Mini-bar & coffee machine</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="prev">&#10094;</span>
+  <img src="" alt="Expanded view" id="lightbox-img">
+  <span class="next">&#10095;</span>
+</div>
+
+<!-- BOOKING FORM -->
+<section class="booking">
+  <h2>Book Your Stay</h2>
+  <form id="bookingForm">
+    <label>Check-in Date</label>
+    <input type="text" id="checkin" placeholder="Select date" required>
+
+    <label>Check-out Date</label>
+    <input type="text" id="checkout" placeholder="Select date" required>
+
+    <label>Guests</label>
+    <select id="guests" required>
+      <option value="">Select</option>
+      <option>1 Adult</option>
+      <option>2 Adults</option>
+      <option>Family (3-4)</option>
+    </select>
+
+    <label>Special Requests</label>
+    <textarea id="requests" placeholder="Any preferences..."></textarea>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="deluxe.js"></script>
+</body>
+</html>
